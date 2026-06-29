@@ -4,7 +4,7 @@
   "description": "Multi-model orchestration skill for Claude Code: Opus 4.8 for design/architecture, Sonnet 4.6 for implementation, Haiku 4.5 for mechanical tasks.",
   "type": "module",
   "bin": {
-    "claude-model-orchestrator": "./dist/cli.js"
+    "claude-model-orchestrator": "dist/cli.js"
   },
   "files": [
     "dist",
@@ -26,6 +26,13 @@
   "engines": {
     "node": ">=18"
   },
-  "keywords": ["claude", "claude-code", "skill", "orchestrator", "ai", "llm"],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "orchestrator",
+    "ai",
+    "llm"
+  ],
   "license": "Apache-2.0"
 }
