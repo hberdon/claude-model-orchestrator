@@ -27,7 +27,7 @@ Agent({ model: "haiku" })   →  Haiku 4.5   ✓
 ## Install
 
 ```bash
-npx claude-model-orchestrator
+npx @hberdon/claude-model-orchestrator
 ```
 
 The installer will ask whether to install **globally** (`~/.claude/skills/`) or **locally** (`.claude/skills/` in the current project). It also patches your `CLAUDE.md` automatically.

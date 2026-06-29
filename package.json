@@ -1,5 +1,5 @@
 {
-  "name": "claude-model-orchestrator",
+  "name": "@hberdon/claude-model-orchestrator",
   "version": "1.0.0",
   "description": "Multi-model orchestration skill for Claude Code: Opus 4.8 for design/architecture, Sonnet 4.6 for implementation, Haiku 4.5 for mechanical tasks.",
   "type": "module",
